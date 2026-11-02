@@ -1,7 +1,7 @@
 #pragma once
 // #define QF_COL_FAILING_EDGE_EVENT
-#define ENCODER_A_PINS { C8 } //v3 A2
-#define ENCODER_B_PINS { B12 } //v3 A3
+#define ENCODER_A_PINS { B12 } //v3 A2
+#define ENCODER_B_PINS { C8 } //v3 A3
 #define ENCODER_RESOLUTIONS { 2 }
 
 #define QF_ADC_PIN B1

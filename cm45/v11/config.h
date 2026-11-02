@@ -27,7 +27,7 @@
 #define MATRIX_COL_PINS     { C12, C10, B4, B5, B6, B7, C0, B8}
 
 
-#define SLEEP_MS 4000
+#define SLEEP_MS 500
 
 
 #define RADIO_LED_INDEX 18
