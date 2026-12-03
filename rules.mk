@@ -10,6 +10,8 @@ WS2812_DRIVER = pwm
 RGB_MATRIX_ENABLE = yes
 RGB_MATRIX_DRIVER = ws2812
 
+SRC += keyboards/cm/cm_battery_rgb.c
+
 SRC += quantum/midi/bytequeue/bytequeue.c
 SRC += quantum/midi/bytequeue/interrupt_setting.c
 

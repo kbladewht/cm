@@ -135,6 +135,7 @@ static bool finished_timer = false;
 
 static bool force_refresh = true;
 static bool oled_sleeping = false;
+static bool oled_powered = true;
 
 static uint8_t current_layer = 0;
 static uint8_t last_active_layer = 255;
@@ -354,6 +355,10 @@ oled_rotation_t oled_init_user(oled_rotation_t rotation) {
 // OLED 主任务
 bool oled_task_user(void) {
 
+    if (!oled_powered) {
+        return false;
+    }
+
     // =========================
     // OLED 自动休眠
     // =========================
@@ -446,7 +451,8 @@ bool  process_record_user_keymap(uint16_t keycode, keyrecord_t *record) {
         case CLOSE_OLED:
             if (record->event.pressed) {
                 xprintf("Close OLED  ...\n");
-                // writeHighPinOutOD(B2);
+                oled_off();
+                oled_powered = false;
                 gpio_set_pin_input(B2) ;
             }
             return false;
@@ -454,8 +460,11 @@ bool  process_record_user_keymap(uint16_t keycode, keyrecord_t *record) {
             if (record->event.pressed) {
                 xprintf("Open OLED  ...\n");
                 writeLowPinOut(B2);
-
-                  oled_on();
+                wait_ms(20);
+                if (!oled_init(OLED_ROTATION_0)) {
+                    xprintf("OLED reinitialization failed\n");
+                    return false;
+                }
 
                 oled_set_brightness(OLED_BRIGHTNESS);
 
@@ -464,6 +473,7 @@ bool  process_record_user_keymap(uint16_t keycode, keyrecord_t *record) {
                 force_refresh = true;
 
                 oled_sleeping = false;
+                oled_powered = true;
             }
             return false;
         default:
