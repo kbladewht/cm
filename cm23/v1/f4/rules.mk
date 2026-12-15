@@ -12,3 +12,4 @@ curr_kb = qf_chibios_d5_f4
 LTO_ENABLE = no
 NKRO_ENABLE = no
 LTO_ENABLE = no
+OPT_DEFS += -DCM_BATTERY_RGB_INDICATOR

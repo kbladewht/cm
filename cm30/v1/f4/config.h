@@ -4,7 +4,7 @@
 
 
 #undef MAX_ADC_QF
-#define MAX_ADC_QF_DEFAULT 2660
+#define MAX_ADC_QF_DEFAULT 3600
 
 
 //#define CHARGE_DETECT_PIN B10

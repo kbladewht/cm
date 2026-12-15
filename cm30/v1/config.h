@@ -59,7 +59,7 @@
 #define MATRIX_COL_PINS     { B4, B3, B8, D2, C12, C10, C0, A5 }
 
 
-#define SLEEP_MS 5000
+#define SLEEP_MS 500
 
 #define RADIO_LED_INDEX 18
 #define BLE1_LED_INDEX 15
