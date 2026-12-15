@@ -339,6 +339,11 @@ void keyboard_post_init_user(void) {
 // OLED 初始化
 oled_rotation_t oled_init_user(oled_rotation_t rotation) {
 
+    if (oled_powered) {
+        writeLowPinOut(B2);
+        wait_ms(20);
+    }
+
     if (oled_rotation_status) {
         return OLED_ROTATION_180;
     }
