@@ -128,10 +128,7 @@ bool rgb_matrix_indicators_user(void) {
 
 
 //OLED
-static uint16_t startup_timer = 0;
-
 static bool oled_rotation_status = false;
-static bool finished_timer = false;
 
 static bool force_refresh = true;
 static bool oled_sleeping = false;
@@ -335,8 +332,6 @@ static void refresh_oled_display(void) {
 // 键盘初始化
 void keyboard_post_init_user(void) {
 
-    startup_timer = timer_read();
-
     force_refresh = true;
 }
 
@@ -392,31 +387,6 @@ bool oled_task_user(void) {
         force_refresh = true;
 
         oled_sleeping = false;
-    }
-
-
-    // =========================
-    // 开机 Logo
-    // =========================
-
-    if (!finished_timer) {
-
-        if (timer_elapsed(startup_timer) < 4000) {
-
-            oled_clear();
-
-            oled_set_cursor(0, 1);
-
-            oled_write_P(PSTR("Starting..."), false);
-
-            return false;
-        }
-
-        finished_timer = true;
-
-        oled_clear();
-
-        force_refresh = true;
     }
 
 

@@ -7,7 +7,7 @@
 #define I2C1_SDA_PIN B7
 
 #define I2C1_ERRATA_FIX  // 如果使用STM32
-#define OLED_I2C_TIMEOUT 1000
+#define OLED_I2C_TIMEOUT 20
 #define OLED_ENABLE_QF
 #define OLED_DISPLAY_128X32
 
