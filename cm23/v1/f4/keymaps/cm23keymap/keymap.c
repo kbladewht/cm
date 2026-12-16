@@ -13,26 +13,26 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   { \
 	{ KC_ESC, KC_1, KC_2, KC_3, KC_4, KC_5}, \
 	{ KC_TAB, KC_Q, KC_W, KC_E, KC_R, KC_T}, \
-	{ KC_CAPS, KC_A, KC_S, KC_D, KC_F, KC_G}, \
-	{ KC_LSFT, KC_Z, KC_X, KC_C, KC_V} \
+	{ MO(1), KC_A, KC_S, KC_D, KC_F, KC_G}, \
+	{ KC_LCTL, KC_Z, KC_X, KC_C, KC_SPC} \
+},
+{ \
+	{ KC_ESC, BL_SW_1, BL_SW_2, BL_SW_3, ADC_SHOW, BLE_DEL}, \
+	{ KC_TAB, KC_Q, KC_W, KC_E, KC_R, KC_T}, \
+	{ MO(1), KC_A, KC_S, KC_D, KC_F, KC_G}, \
+	{ KC_LCTL, KC_Z, RGB_RMOD, RGB_MOD, RGB_TOG} \
 },
 { \
 	{ KC_ESC, KC_1, KC_2, KC_3, KC_4, KC_5}, \
 	{ KC_TAB, KC_Q, KC_W, KC_E, KC_R, KC_T}, \
-	{ KC_CAPS, KC_A, KC_S, KC_D, KC_F, KC_G}, \
-	{ KC_LSFT, KC_Z, KC_X, KC_C, KC_V} \
+	{ MO(1), KC_A, KC_S, KC_D, KC_F, KC_G}, \
+	{ KC_LCTL, KC_Z, KC_X, KC_C, KC_SPC} \
 },
 { \
 	{ KC_ESC, KC_1, KC_2, KC_3, KC_4, KC_5}, \
 	{ KC_TAB, KC_Q, KC_W, KC_E, KC_R, KC_T}, \
-	{ KC_CAPS, KC_A, KC_S, KC_D, KC_F, KC_G}, \
-	{ KC_LSFT, KC_Z, KC_X, KC_C, KC_V} \
-},
-{ \
-	{ KC_ESC, KC_1, KC_2, KC_3, KC_4, KC_5}, \
-	{ KC_TAB, KC_Q, KC_W, KC_E, KC_R, KC_T}, \
-	{ KC_CAPS, KC_A, KC_S, KC_D, KC_F, KC_G}, \
-	{ KC_LSFT, KC_Z, KC_X, KC_C, KC_V} \
+	{ MO(1), KC_A, KC_S, KC_D, KC_F, KC_G}, \
+	{ KC_LCTL, KC_Z, KC_X, KC_C, KC_SPC} \
 }
 };
 
