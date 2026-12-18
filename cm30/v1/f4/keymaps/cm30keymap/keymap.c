@@ -24,7 +24,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 },
 [1] = { \
 	{ KC_NO, TO(0), TO(1), TO(2), TO(3), KC_NO, KC_NO, KC_NO}, \
-	{ KC_TAB, KC_Q, KC_W, KC_E, KC_R, BLE_DEL, KC_NO, KC_NO}, \
+	{ BL_SW_1, BL_SW_2, BL_SW_3, RADIO, ADC_SHOW, BLE_DEL, KC_NO, KC_NO}, \
 	{ KC_CAPS, KC_A, KC_S, KC_D, KC_F, KC_G, MO(1), MO(2)}, \
 	{ KC_LSFT, KC_Z, KC_X, KC_C, KC_V, KC_B, KC_NO, KC_NO}, \
 	{ OPEN_OLED, CLOSE_OLED, KC_LALT, KC_SPC, KC_NO, KC_LEFT, RGB_TOG, KC_NO} \
